@@ -1,0 +1,6 @@
+2026-12-27 09:00:01 INFO  User 101 logged in
+2026-12-27 09:01:05 ERROR Payment failed for Order 5001
+2026-12-27 09:05:12 INFO  Server health check OK
+2026-12-27 09:15:05 ERROR Account locked for User 102
+2026-12-27 09:20:44 CRITICAL Server out of memory
+2026-12-27 09:30:11 ERROR Database connection failed
